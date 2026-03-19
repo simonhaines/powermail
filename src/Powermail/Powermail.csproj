@@ -21,7 +21,7 @@
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="6.0.1" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="6.0.0" />
     <PackageReference Include="Microsoft.Extensions.Options" Version="6.0.0" />
-    <PackageReference Include="scriban" Version="5.4.4" />
+    <PackageReference Include="scriban" Version="6.6.0" />
     <PackageReference Include="Superpower" Version="3.0.0" />
   </ItemGroup>
 
